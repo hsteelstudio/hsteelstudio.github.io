@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TallMe: Posture &amp; Stretching</title>
+<meta name="description" content="Stand, sit and move better. A few minutes a day. Get TallMe for iPhone or Android.">
+<meta property="og:title" content="TallMe: Posture &amp; Stretching">
+<meta property="og:description" content="Stand, sit and move better. A few minutes a day.">
+<meta property="og:image" content="https://hsteelstudio.github.io/tallme/icon.png">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#FBD648;color:#1c1a12;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;padding:24px}
+main{width:100%;max-width:360px}
+img{width:112px;height:112px;border-radius:26px}
+h1{font-size:40px;margin:18px 0 6px}
+p{font-size:18px;line-height:1.4;margin:0 0 28px}
+a{display:block;padding:17px;margin:12px 0;border-radius:16px;background:#1c1a12;color:#fff;font-size:18px;font-weight:600;text-decoration:none}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<img src="icon.png" alt="">
+<h1>TallMe</h1>
+<p>Stand, sit and move better.<br>A few minutes a day.</p>
+<a id="ios" href="https://apps.apple.com/app/id6842161834">iPhone: App Store</a>
+<a id="android" href="https://play.google.com/store/apps/details?id=com.tallme">Android: Google Play</a>
+</main>
+<script>
+(function(){
+  var ua=navigator.userAgent, id=null;
+  if(/android/i.test(ua)) id='android';
+  else if(/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1)) id='ios';
+  if(id) location.replace(document.getElementById(id).href);
+})();
+</script>
+</body>
+</html>
